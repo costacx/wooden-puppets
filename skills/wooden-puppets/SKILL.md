@@ -9,7 +9,7 @@ description: >-
 license: MIT
 metadata:
   author: Ricardo Xalma (CostaCX)
-  version: "1.0.0"
+  version: "1.1.0"
 ---
 
 # Wooden Puppets
@@ -38,6 +38,8 @@ Answer, and write the lettering, in the user's language.
 6. **Video:** `python3 scripts/capture.py FOLDER video` writes `video.mp4` with sound. Without a graphics card, count on a few minutes. Watch it before delivering it.
 
 `MANUAL.md` has every tool, a worked example and ready-made prompts.
+
+`references/style.md` has the numbers behind the look, a palette, times and five subjects: read it before you choose colours and speeds. `examples/dog.js` is a second, shorter scene.
 
 ## How it moves
 
